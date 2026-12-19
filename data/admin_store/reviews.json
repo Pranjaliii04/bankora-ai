@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rev_sample_1",
+    "questionId": "q_bank_01",
+    "questionText": "Under the Reserve Bank of India Act, 1934, what is the statutory inflation target assigned to the Monetary Policy Committee (MPC)?",
+    "subject": "Banking Awareness",
+    "topic": "Monetary Policy & RBI",
+    "reason": "Reported by Student: Clarify tolerance band vs target",
+    "reportedBy": "student.rahul@example.com",
+    "reportedAt": "2026-11-04T14:23:13.967Z",
+    "studentComment": "Please confirm whether the target is 4% specifically or 2-6%.",
+    "status": "Approved",
+    "resolutionNotes": "Audited against Section 45ZA of RBI Act. Explanation clarifies both target (4%) and band (2% to 6%).",
+    "resolvedAt": "2026-11-05T14:23:13.967Z",
+    "resolvedBy": "jpranjali1904@gmail.com",
+    "auditTrail": [
+      {
+        "adminEmail": "jpranjali1904@gmail.com",
+        "action": "Reviewed and confirmed authoritative key",
+        "timestamp": "2026-11-05T14:23:13.967Z",
+        "notes": "Verified against RBI Gazette notification."
+      }
+    ]
+  },
+  {
+    "id": "rev_sample_2",
+    "questionId": "q_comp_01",
+    "questionText": "Which protocol is responsible for automatically assigning dynamic IP addresses to client devices on a local area network?",
+    "subject": "Computer Knowledge",
+    "topic": "Networking & Protocols",
+    "reason": "Unverified Question Check",
+    "reportedBy": "System Integrity Scanner",
+    "reportedAt": "2026-11-05T02:23:13.967Z",
+    "studentComment": "Automated verification check completed.",
+    "status": "Pending",
+    "auditTrail": []
+  }
+]

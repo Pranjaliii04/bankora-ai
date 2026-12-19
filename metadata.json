@@ -1,0 +1,6 @@
+{
+  "name": "Bankora AI — Banking Exam Preparation Platform",
+  "description": "Prepare Smart. Practice Better. Achieve More. Bankora AI is an AI-powered banking exam preparation platform for IBPS PO, Clerk, SBI PO, Clerk, and RRB aspirants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

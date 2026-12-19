@@ -1,0 +1,82 @@
+[
+  {
+    "id": "log_1793888639276_w76i",
+    "adminId": "admin",
+    "adminEmail": "admin@bankora.ai",
+    "action": "Question Deleted",
+    "entityType": "question",
+    "recordId": "q_1793888639269_ddv6",
+    "details": "Deleted question: \"Test Automated Question: What is 25 percent of 400 in bankin...\" from Quantitative Aptitude.",
+    "timestamp": "2026-11-05T14:23:59.276Z"
+  },
+  {
+    "id": "log_1793888639274_eew5",
+    "adminId": "admin",
+    "adminEmail": "admin@bankora.ai",
+    "action": "Question Updated",
+    "entityType": "question",
+    "recordId": "q_1793888639269_ddv6",
+    "details": "Updated question \"q_1793888639269_ddv6\" in Quantitative Aptitude (Percentages).",
+    "timestamp": "2026-11-05T14:23:59.274Z"
+  },
+  {
+    "id": "log_1793888639271_4vn2",
+    "adminId": "admin",
+    "adminEmail": "admin@bankora.ai",
+    "action": "Question Created",
+    "entityType": "question",
+    "recordId": "q_1793888639269_ddv6",
+    "details": "Added new Quantitative Aptitude question on \"Percentages\" (Easy). Answer: 100.",
+    "timestamp": "2026-11-05T14:23:59.271Z"
+  },
+  {
+    "id": "log_1793888615432_fr8z",
+    "adminId": "admin",
+    "adminEmail": "admin@bankora.ai",
+    "action": "Question Deleted",
+    "entityType": "question",
+    "recordId": "q_1793888615424_19t9",
+    "details": "Deleted question: \"Test Automated Question: What is 25 percent of 400 in bankin...\" from Quantitative Aptitude.",
+    "timestamp": "2026-11-05T14:23:35.432Z"
+  },
+  {
+    "id": "log_1793888615429_84pz",
+    "adminId": "admin",
+    "adminEmail": "admin@bankora.ai",
+    "action": "Question Updated",
+    "entityType": "question",
+    "recordId": "q_1793888615424_19t9",
+    "details": "Updated question \"q_1793888615424_19t9\" in Quantitative Aptitude (Percentages).",
+    "timestamp": "2026-11-05T14:23:35.429Z"
+  },
+  {
+    "id": "log_1793888615426_uuiz",
+    "adminId": "admin",
+    "adminEmail": "admin@bankora.ai",
+    "action": "Question Created",
+    "entityType": "question",
+    "recordId": "q_1793888615424_19t9",
+    "details": "Added new Quantitative Aptitude question on \"Percentages\" (Easy). Answer: 100.",
+    "timestamp": "2026-11-05T14:23:35.426Z"
+  },
+  {
+    "id": "log_1793888593975_i7o0",
+    "adminId": "admin",
+    "adminEmail": "admin@bankora.ai",
+    "action": "Question Created",
+    "entityType": "question",
+    "recordId": "q_1793888593974_hqx9",
+    "details": "Added new Quantitative Aptitude question on \"Percentages\" (Easy). Answer: 100.",
+    "timestamp": "2026-11-05T14:23:13.975Z"
+  },
+  {
+    "id": "log_init_1",
+    "adminId": "usr_admin_root_1",
+    "adminEmail": "jpranjali1904@gmail.com",
+    "action": "System Initialized",
+    "entityType": "auth",
+    "recordId": "system_root",
+    "details": "Initial database seeded with 99+ questions across Quant, Reasoning, English, Banking Awareness, and Computer Knowledge.",
+    "timestamp": "2026-11-05T14:23:13.968Z"
+  }
+]

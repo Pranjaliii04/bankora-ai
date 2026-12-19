@@ -1,0 +1,34 @@
+[
+  {
+    "id": "usr_admin_root_1",
+    "name": "Pranjali (System Administrator)",
+    "email": "jpranjali1904@gmail.com",
+    "role": "admin",
+    "createdAt": "2026-11-05T14:23:13.964Z",
+    "isProtected": true
+  },
+  {
+    "id": "usr_admin_root_2",
+    "name": "Bankora Lead Administrator",
+    "email": "admin@bankora.ai",
+    "role": "admin",
+    "createdAt": "2026-11-05T14:23:13.964Z",
+    "isProtected": true
+  },
+  {
+    "id": "usr_student_demo_1",
+    "name": "Rahul Sharma",
+    "email": "student.rahul@example.com",
+    "role": "student",
+    "createdAt": "2026-10-29T14:23:13.964Z",
+    "isProtected": false
+  },
+  {
+    "id": "usr_student_demo_2",
+    "name": "Ananya Verma",
+    "email": "ananya.banking@example.com",
+    "role": "student",
+    "createdAt": "2026-11-01T14:23:13.964Z",
+    "isProtected": false
+  }
+]

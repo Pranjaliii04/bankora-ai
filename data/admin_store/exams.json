@@ -1,0 +1,276 @@
+[
+  {
+    "id": "exam_ibps_po",
+    "name": "IBPS Probationary Officer (PO)",
+    "code": "IBPS PO",
+    "category": "National Public Sector Banks",
+    "subjects": [
+      "Quantitative Aptitude",
+      "Reasoning Ability",
+      "English Language",
+      "General Awareness"
+    ],
+    "stages": [
+      "Prelims",
+      "Mains",
+      "Interview"
+    ],
+    "topics": {
+      "Quantitative Aptitude": [
+        "Simplification & Approximation",
+        "Quadratic Equations",
+        "Number Series",
+        "Data Interpretation",
+        "Arithmetic Word Problems"
+      ],
+      "Reasoning Ability": [
+        "Syllogisms",
+        "Inequalities",
+        "Puzzles & Seating Arrangement",
+        "Blood Relations",
+        "Coding-Decoding"
+      ],
+      "English Language": [
+        "Reading Comprehension",
+        "Error Spotting",
+        "Cloze Test",
+        "Para Jumbles",
+        "Vocabulary"
+      ],
+      "General Awareness": [
+        "Banking Awareness",
+        "Current Affairs",
+        "Financial Awareness",
+        "Static GK"
+      ]
+    },
+    "isActive": true,
+    "createdAt": "2026-11-05T14:23:13.967Z",
+    "updatedAt": "2026-11-05T14:23:13.967Z"
+  },
+  {
+    "id": "exam_sbi_po",
+    "name": "State Bank of India Probationary Officer (PO)",
+    "code": "SBI PO",
+    "category": "State Bank of India",
+    "subjects": [
+      "Quantitative Aptitude",
+      "Reasoning Ability",
+      "English Language",
+      "General Awareness"
+    ],
+    "stages": [
+      "Prelims",
+      "Mains",
+      "Group Exercise & Interview"
+    ],
+    "topics": {
+      "Quantitative Aptitude": [
+        "Advanced Data Interpretation",
+        "Data Sufficiency",
+        "Caselets",
+        "Arithmetic"
+      ],
+      "Reasoning Ability": [
+        "Multi-variable Puzzles",
+        "Critical Reasoning",
+        "Input-Output",
+        "Reverse Syllogisms"
+      ],
+      "English Language": [
+        "Advanced Reading Comprehension",
+        "Sentence Rearrangement",
+        "Grammar"
+      ],
+      "General Awareness": [
+        "Banking & Financial Awareness",
+        "Economy",
+        "Union Budget",
+        "RBI Notifications"
+      ]
+    },
+    "isActive": true,
+    "createdAt": "2026-11-05T14:23:13.967Z",
+    "updatedAt": "2026-11-05T14:23:13.967Z"
+  },
+  {
+    "id": "exam_ibps_clerk",
+    "name": "IBPS Clerical Cadre",
+    "code": "IBPS Clerk",
+    "category": "National Public Sector Banks",
+    "subjects": [
+      "Quantitative Aptitude",
+      "Reasoning Ability",
+      "English Language",
+      "General Awareness"
+    ],
+    "stages": [
+      "Prelims",
+      "Mains"
+    ],
+    "topics": {
+      "Quantitative Aptitude": [
+        "Speed Math",
+        "Simplification",
+        "Arithmetic",
+        "Table & Bar DI"
+      ],
+      "Reasoning Ability": [
+        "Alphabet Series",
+        "Syllogism",
+        "Simple Floor Puzzles",
+        "Direction Sense"
+      ],
+      "English Language": [
+        "Grammar Rules",
+        "Reading Comprehension",
+        "Fillers"
+      ],
+      "General Awareness": [
+        "Current Affairs",
+        "Banking Concepts",
+        "Government Schemes"
+      ]
+    },
+    "isActive": true,
+    "createdAt": "2026-11-05T14:23:13.967Z",
+    "updatedAt": "2026-11-05T14:23:13.967Z"
+  },
+  {
+    "id": "exam_sbi_clerk",
+    "name": "SBI Junior Associates (Clerical)",
+    "code": "SBI Clerk",
+    "category": "State Bank of India",
+    "subjects": [
+      "Quantitative Aptitude",
+      "Reasoning Ability",
+      "English Language",
+      "General Awareness"
+    ],
+    "stages": [
+      "Prelims",
+      "Mains"
+    ],
+    "topics": {
+      "Quantitative Aptitude": [
+        "Simplification",
+        "Approximation",
+        "Arithmetic",
+        "DI Sets"
+      ],
+      "Reasoning Ability": [
+        "Puzzles",
+        "Inequality",
+        "Alphanumeric Series"
+      ],
+      "English Language": [
+        "Cloze Test",
+        "Error Detection",
+        "Comprehension"
+      ],
+      "General Awareness": [
+        "Monthly Current Affairs",
+        "Financial Awareness"
+      ]
+    },
+    "isActive": true,
+    "createdAt": "2026-11-05T14:23:13.967Z",
+    "updatedAt": "2026-11-05T14:23:13.967Z"
+  },
+  {
+    "id": "exam_ibps_rrb_po",
+    "name": "IBPS RRB Officer Scale I (PO)",
+    "code": "IBPS RRB PO",
+    "category": "Regional Rural Banks",
+    "subjects": [
+      "Quantitative Aptitude",
+      "Reasoning Ability",
+      "English Language",
+      "General Awareness",
+      "Computer Knowledge"
+    ],
+    "stages": [
+      "Prelims",
+      "Mains",
+      "Interview"
+    ],
+    "topics": {
+      "Quantitative Aptitude": [
+        "Number Series",
+        "Quadratic Equations",
+        "Arithmetic",
+        "DI"
+      ],
+      "Reasoning Ability": [
+        "Puzzles",
+        "Syllogisms",
+        "Order and Ranking"
+      ],
+      "English Language": [
+        "Grammar",
+        "Reading Comprehension",
+        "Vocabulary"
+      ],
+      "General Awareness": [
+        "Rural Banking",
+        "Priority Sector Lending",
+        "Current Affairs"
+      ],
+      "Computer Knowledge": [
+        "Networking",
+        "Hardware",
+        "Software",
+        "MS Office",
+        "Security"
+      ]
+    },
+    "isActive": true,
+    "createdAt": "2026-11-05T14:23:13.967Z",
+    "updatedAt": "2026-11-05T14:23:13.967Z"
+  },
+  {
+    "id": "exam_ibps_rrb_clerk",
+    "name": "IBPS RRB Office Assistant (Multipurpose)",
+    "code": "IBPS RRB Clerk",
+    "category": "Regional Rural Banks",
+    "subjects": [
+      "Quantitative Aptitude",
+      "Reasoning Ability",
+      "English Language",
+      "General Awareness",
+      "Computer Knowledge"
+    ],
+    "stages": [
+      "Prelims",
+      "Mains"
+    ],
+    "topics": {
+      "Quantitative Aptitude": [
+        "Simplification",
+        "Number Series",
+        "Basic Arithmetic"
+      ],
+      "Reasoning Ability": [
+        "Basic Puzzles",
+        "Inequalities",
+        "Syllogism"
+      ],
+      "English Language": [
+        "Comprehension",
+        "Grammar Basics"
+      ],
+      "General Awareness": [
+        "Current Affairs",
+        "Banking & Financial Awareness"
+      ],
+      "Computer Knowledge": [
+        "Basics of Computers",
+        "Internet",
+        "Shortcuts"
+      ]
+    },
+    "isActive": true,
+    "createdAt": "2026-11-05T14:23:13.967Z",
+    "updatedAt": "2026-11-05T14:23:13.967Z"
+  }
+]
